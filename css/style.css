@@ -13,7 +13,7 @@ body{
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    background: url(/img/fundo\ tela\ de\ login.jpg);
+    background-image: url('../img/fundo tela de login.jpg');
     background-position: bottom;
 }
 
